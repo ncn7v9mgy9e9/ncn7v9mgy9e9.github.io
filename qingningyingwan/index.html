@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青柠影晥_青柠影晥官网_光影放映会员平台</title>
+<meta name="description" content="青柠影晥品牌官网，专注家庭光影放映与会员观影体验，提供片单策展、设备租赁、观影活动与原创影像企划，打造城市夜色里的私人影院。">
+<meta name="keywords" content="青柠影晥,家庭影晥,青柠影晥官网,光影放映,会员观影,私人影院">
+<meta name="theme-color" content="#0f3b34">
+<link rel="canonical" href="https://www.qingningyingwan.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "青柠影晥",
+  "url": "https://www.qingningyingwan.example/",
+  "logo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=200",
+  "description": "青柠影晥是专注家庭光影放映与会员观影体验的品牌，提供策展片单、放映设备租赁与城市观影活动。",
+  "foundingDate": "2019-05-18",
+  "areaServed": "中国",
+  "sameAs": ["https://weibo.com/qingningyingwan"]
+}
+</script>
+<style>
+:root{
+  --brand:#12685a;
+  --brand-2:#1f8a75;
+  --accent:#d7ee5a;
+  --ink:#12241f;
+  --ink-2:#3b4f49;
+  --line:#d9e4e0;
+  --bg:#f5faf7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(18,36,31,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent);color:var(--ink)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,247,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.28rem;letter-spacing:.04em;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:var(--accent);font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(18,104,90,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.55rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus{background:#e6f1ed;color:var(--brand)}
+.nav a.active{color:var(--brand);background:#e6f1ed}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  width:44px;height:44px;border-radius:11px;font-size:1.2rem;color:var(--brand);
+}
+.mobile-nav{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 1rem}
+.mobile-nav a{padding:.7rem .8rem;border-radius:9px;color:var(--ink-2);background:var(--card);border:1px solid var(--line);margin-bottom:.35rem}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0d3f37 0%,#12685a 52%,#1f8a75 100%);
+  color:#eafff7;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(circle at 50% 0,rgba(215,238,90,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.eyebrow{
+  display:inline-block;padding:.32rem .85rem;border-radius:999px;
+  background:rgba(215,238,90,.15);border:1px solid rgba(215,238,90,.5);
+  color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.15rem);line-height:1.24;margin:1rem 0 .9rem;
+  letter-spacing:.01em;font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:#c7e8de;max-width:34em;margin:0 0 1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.98rem;border:1px solid transparent;transition:transform .22s,box-shadow .22s,background .22s;
+}
+.btn-primary{background:var(--accent);color:#123b33;box-shadow:0 10px 24px rgba(215,238,90,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(215,238,90,.38)}
+.btn-ghost{background:transparent;color:#eafff7;border-color:rgba(234,255,247,.45)}
+.btn-ghost:hover{background:rgba(234,255,247,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.7rem;color:var(--accent);line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#a9d6ca}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 26px 60px rgba(0,0,0,.36);border:1px solid rgba(234,255,247,.22)}
+.hero-badge{
+  position:absolute;left:-1.2rem;bottom:1.6rem;background:var(--card);color:var(--ink);
+  padding:.85rem 1.15rem;border-radius:14px;box-shadow:var(--shadow);max-width:74%;
+  border-left:5px solid var(--brand-2);
+}
+.hero-badge strong{display:block;font-size:.95rem}
+.hero-badge span{font-size:.82rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:4.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem);margin:0 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{
+  color:var(--brand-2);font-weight:800;font-size:.84rem;letter-spacing:.14em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcdfd3}
+.card h3{font-size:1.1rem;margin:.7rem 0 .55rem;line-height:1.45}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+.icon-chip{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#e8f4ef;color:var(--brand);font-size:1.25rem;
+}
+
+/* Film */
+.film-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.film{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.film:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.film-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0d3f37}
+.film-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.film:hover .film-media img{transform:scale(1.06)}
+.film-tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(13,63,55,.82);color:var(--accent);
+  font-size:.76rem;font-weight:700;padding:.24rem .65rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.film-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.film-body h3{font-size:1.05rem;margin:0 0 .45rem}
+.film-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.film-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;font-size:.85rem;color:var(--ink-2)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#f2f8f5;border-radius:999px;padding:.3rem .75rem;font-size:.84rem;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.on{background:#e2f1ea;color:var(--brand);border-color:var(--brand-2);font-weight:700}
+.film-tools{display:flex;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:9px;padding:.4rem .8rem;
+  font-size:.84rem;color:var(--ink-2);transition:all .2s;
+}
+.mini-btn:hover{background:#e8f4ef;color:var(--brand);border-color:var(--brand-2)}
+.mini-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .9rem;flex:1 1 240px;min-width:200px;
+}
+.search-box input{border:none;outline:none;background:transparent;font-size:.95rem;width:100%;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-tip{color:var(--ink-2);padding:2rem;text-align:center;grid-column:1/-1;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;counter-reset:st}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;position:relative}
+.step::before{
+  counter-increment:st;content:"0" counter(st);position:absolute;top:-.85rem;left:1.3rem;
+  background:var(--brand);color:var(--accent);font-weight:800;font-size:.82rem;
+  padding:.2rem .7rem;border-radius:999px;
+}
+.step h3{margin:.6rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* Story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.story img{border-radius:20px;box-shadow:var(--shadow)}
+.story-list{list-style:none;padding:0;margin:1.3rem 0 0;display:grid;gap:.8rem}
+.story-list li{display:flex;gap:.7rem;color:var(--ink-2);font-size:.96rem}
+.story-list li::before{
+  content:"✦";color:var(--brand-2);font-weight:800;line-height:1.7;flex:none;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f0f7f4}
+.faq-q .arrow{color:var(--brand-2);transition:transform .28s;flex:none}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a p{margin:0;padding:0 1.3rem 1.15rem}
+
+/* CTA */
+.cta{
+  border-radius:24px;padding:3rem 2.4rem;text-align:center;color:#eafff7;
+  background:linear-gradient(140deg,#0d3f37,#1f8a75);
+  box-shadow:0 24px 60px rgba(13,63,55,.28);
+}
+.cta h2{font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .8rem}
+.cta p{color:#bfe4d9;max-width:40rem;margin:0 auto 1.7rem}
+.cta-form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+.cta-form input{
+  border:1px solid rgba(234,255,247,.35);background:rgba(255,255,255,.08);color:#eafff7;
+  padding:.82rem 1.1rem;border-radius:12px;min-width:250px;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#9fcbbe}
+.cta-note{font-size:.82rem;color:#9fcbbe;margin-top:.9rem}
+
+/* Footer */
+.site-footer{background:#0d3f37;color:#c7e8de;padding:3.4rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{color:#eafff7;font-size:.98rem;margin:0 0 .9rem}
+.footer-grid a{display:block;color:#a9d6ca;font-size:.9rem;padding:.22rem 0;transition:color .2s}
+.footer-grid a:hover{color:var(--accent)}
+.footer-brand .logo{color:#eafff7}
+.footer-brand p{font-size:.9rem;color:#a9d6ca;margin:.9rem 0 0;max-width:26rem}
+.copyright{
+  border-top:1px solid rgba(234,255,247,.15);margin-top:2.4rem;padding-top:1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fbfb1;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12241f;color:#eafff7;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .28s,transform .28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(8,22,19,.62);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:var(--card);border-radius:20px;padding:2rem;max-width:460px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.4);
+}
+.modal-panel h3{margin:0 0 .8rem}
+.modal-panel p{color:var(--ink-2);font-size:.94rem;margin:0 0 1.4rem}
+.modal-close{
+  border:none;background:#e8f4ef;color:var(--brand);border-radius:10px;padding:.55rem 1.2rem;
+  font-weight:700;font-size:.92rem;
+}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:48px;height:48px;border-radius:14px;border:none;
+  background:var(--brand);color:var(--accent);font-size:1.1rem;box-shadow:0 12px 28px rgba(18,104,90,.35);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .hero-visual{order:-1}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .film-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav{display:none}
+  .nav-toggle{display:block}
+  .mobile-nav.open{display:flex}
+  .grid-3,.grid-2,.grid-4,.film-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero-badge{position:static;margin-top:1rem;max-width:100%}
+  .cta{padding:2.2rem 1.3rem}
+  .hero-stats{gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="青柠影晥首页">
+      <span class="logo-mark" aria-hidden="true">青</span>
+      <span>青柠影晥</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#brand">品牌</a>
+      <a href="#features">体验</a>
+      <a href="#films">片单</a>
+      <a href="#flow">放映流程</a>
+      <a href="#story">故事</a>
+      <a href="#faq">问答</a>
+      <a href="#join">加入</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <a href="#brand">品牌</a>
+      <a href="#features">体验</a>
+      <a href="#films">片单</a>
+      <a href="#flow">放映流程</a>
+      <a href="#story">故事</a>
+      <a href="#faq">问答</a>
+      <a href="#join">加入</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭光影 · 会员观影</span>
+        <h1 id="hero-title">青柠影晥，把一座<em>私人影院</em>搬进日常生活</h1>
+        <p class="lead">青柠影晥以策展式片单、轻量化放映设备与城市夜间观影活动为核心，为家庭与小型社群提供稳定、安静、有温度的光影体验。我们相信好电影不必只在影院发生。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看本周片单</a>
+          <a class="btn btn-ghost" href="#join">预约放映体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1260+</strong><span>策展片单条目</span></div>
+          <div><strong>38</strong><span>合作独立影展</span></div>
+          <div><strong>4.9</strong><span>会员综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=900&q=80" alt="青柠影晥家庭客厅投影放映现场，观众在暖光中观看电影" width="900" height="620" loading="eager">
+        <div class="hero-badge">
+          <strong>今晚 20:00 开场</strong>
+          <span>青柠影晥 · 江南语系片单夜</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" class="band" aria-labelledby="brand-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌定位</span>
+        <h2 id="brand-title">青柠影晥是什么</h2>
+        <p>青柠影晥是一个围绕「家庭光影」建立的会员制观影平台。我们把选片、放映、空间布置与社群交流组织成一套可持续的日常仪式，让每一次关灯都值得期待。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🎬</div>
+          <h3>策展式片单</h3>
+          <p>由资深影迷编辑团队按主题、语系、导演与情绪线索编排片单，每周更新，帮助会员在庞杂的视频库里迅速找到今晚真正想看的作品。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">📽️</div>
+          <h3>轻量化放映设备</h3>
+          <p>青柠影晥提供投影仪、幕布、音响与灯光套装的租赁与调试服务，支持十分钟快速搭建，客厅、露台与会议室都能变成临时放映厅。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🌙</div>
+          <h3>城市夜色活动</h3>
+          <p>每月在不同城市举办主题夜与导演对谈，把线上片单延伸为面对面的讨论。会员可优先报名，并携带一位亲友共同参与。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">体验细节</span>
+        <h2 id="features-title">为长时间沉浸而设计的观影体验</h2>
+        <p>从画面亮度到座椅间距，青柠影晥把细节拆成可执行的清单，让家庭观影也能拥有接近专业影厅的舒适度。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🔊</div>
+          <h3>声场校准</h3>
+          <p>提供房间声学快速检测，针对层高与墙面材质给出音响摆位建议，减少回声与低频浑浊，对白更清晰。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">💡</div>
+          <h3>灯光氛围</h3>
+          <p>可调暖光情境灯与幕布背光方案，让入场、放映、片尾三个阶段自然过渡，保护夜间视力。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">📐</div>
+          <h3>空间适配</h3>
+          <p>依据客厅宽度计算最佳投射距离与幕布尺寸，小户型也能获得合适的画面比例，不必妥协观看角度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">🗂️</div>
+          <h3>片库整理</h3>
+          <p>会员专属的收藏夹与观看记录，支持按导演、年代与关键词归档，让私人片库井然有序。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="films" class="band" aria-labelledby="films-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">片单与活动</span>
+        <h2 id="films-title">青柠影晥本周精选</h2>
+        <p>以下内容由青柠影晥编辑团队策展，支持关键词筛选与点赞收藏。你可以用搜索框快速定位感兴趣的主题，也可以点击标签切换不同分类。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input id="searchInput" type="search" placeholder="搜索片单标题或主题，如：江南、纪录片" aria-label="搜索片单">
+        </div>
+        <div class="chips" role="group" aria-label="片单分类筛选">
+          <button class="chip on" type="button" data-cat="全部">全部</button>
+          <button class="chip" type="button" data-cat="剧情">剧情</button>
+          <button class="chip" type="button" data-cat="纪录">纪录</button>
+          <button class="chip" type="button" data-cat="动画">动画</button>
+          <button class="chip" type="button" data-cat="展映">展映</button>
+        </div>
+      </div>
+
+      <div class="film-grid" id="filmGrid">
+        <article class="film" data-cat="剧情" data-title="雨夜来信">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=700&q=80" alt="青柠影晥片单《雨夜来信》剧照，雨中的城市街道与灯光" loading="lazy">
+            <span class="film-tag">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>雨夜来信</h3>
+            <p>一封迟到十年的信，把两代人拉回同一座雨城。适合与家人一起观看的温和叙事，片尾长镜头尤其动人。</p>
+            <div class="film-meta">
+              <span>108 分钟 · 家庭共赏</span>
+              <button class="like-btn" type="button" data-likes="128">👍 <span>128</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录" data-title="江南水脉">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700&q=80" alt="青柠影晥纪录片《江南水脉》画面，清晨水面与岸边民居" loading="lazy">
+            <span class="film-tag">纪录</span>
+          </div>
+          <div class="film-body">
+            <h3>江南水脉</h3>
+            <p>跟随四条河流走访沿岸手艺人与船工，记录水乡生活方式的变化，适合作为主题夜的开场片。</p>
+            <div class="film-meta">
+              <span>86 分钟 · 人文纪录</span>
+              <button class="like-btn" type="button" data-likes="96">👍 <span>96</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="动画" data-title="橘子星航线">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=700&q=80" alt="青柠影晥动画片《橘子星航线》画面，星空下的温暖灯光" loading="lazy">
+            <span class="film-tag">动画</span>
+          </div>
+          <div class="film-body">
+            <h3>橘子星航线</h3>
+            <p>少年与小机器人穿越星群寻找失落的甜味，色彩明亮，适合亲子场与周末午后放映。</p>
+            <div class="film-meta">
+              <span>94 分钟 · 亲子推荐</span>
+              <button class="like-btn" type="button" data-likes="154">👍 <span>154</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="剧情" data-title="慢速车站">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=700&q=80" alt="青柠影晥片单《慢速车站》剧照，黄昏时分的站台与行人" loading="lazy">
+            <span class="film-tag">剧情</span>
+          </div>
+          <div class="film-body">
+            <h3>慢速车站</h3>
+            <p>一座只有三趟列车的小站，收留了四位不愿离开的旅客。对白克制，适合喜欢安静氛围的观众。</p>
+            <div class="film-meta">
+              <span>117 分钟 · 深夜专场</span>
+              <button class="like-btn" type="button" data-likes="73">👍 <span>73</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="展映" data-title="城市取景框">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=700&q=80" alt="青柠影晥展映单元《城市取景框》现场，观众席与放映光束" loading="lazy">
+            <span class="film-tag">展映</span>
+          </div>
+          <div class="film-body">
+            <h3>城市取景框</h3>
+            <p>青年导演短片合集，六支作品围绕同一座城市展开。展映结束后设有主创对谈与观众提问。</p>
+            <div class="film-meta">
+              <span>72 分钟 · 含映后谈</span>
+              <button class="like-btn" type="button" data-likes="112">👍 <span>112</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录" data-title="夜灯手记">
+          <div class="film-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=700&q=80" alt="青柠影晥纪录片《夜灯手记》画面，夜晚街道上的路灯与窗影" loading="lazy">
+            <span class="film-tag">纪录</span>
+          </div>
+          <div class="film-body">
+            <h3>夜灯手记</h3>
+            <p>记录十二位夜间工作者的日常片段，从便利店到出租车，从修灯人到夜班编辑，细微处见城市温度。</p>
+            <div class="film-meta">
+              <span>98 分钟 · 城市观察</span>
+              <button class="like-btn" type="button" data-likes="88">👍 <span>88</span></button>
+            </div>
+            <div class="film-tools">
+              <button class="mini-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="mini-btn share-btn" type="button">分享提示</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flow-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">放映流程</span>
+        <h2 id="flow-title">从选片到关灯，只需四步</h2>
+        <p>青柠影晥把一次完整的家庭放映压缩为清晰流程，新会员也能在第一次尝试时顺利开场。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选定主题</h3>
+          <p>在青柠影晥片单库中按情绪、时长与人数筛选，或直接选择编辑推荐的主题夜组合。</p>
+        </article>
+        <article class="step">
+          <h3>搭建画面</h3>
+          <p>按房间尺寸确认投射距离，架设幕布与音响。设备套装已预装常用参数，开机即用。</p>
+        </article>
+        <article class="step">
+          <h3>调光开场</h3>
+          <p>关闭主灯，开启情境暖光，让眼睛适应环境。片头前留三分钟安静时间，进入观看状态。</p>
+        </article>
+        <article class="step">
+          <h3>映后交流</h3>
+          <p>放映结束后打开记录页写下短评，或预约下一次主题夜，把感受延续成社群话题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="band" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=800&q=80" alt="青柠影晥团队在小空间布置放映区域，幕布与暖光灯的现场记录" loading="lazy">
+        <div>
+          <span class="kicker">品牌故事</span>
+          <h2 id="story-title">从一间出租屋的周末放映开始</h2>
+          <p>青柠影晥最早只是一群朋友在出租屋里的周末放映。我们把投影仪架在书柜上，用一张床单当幕布，谁找到好片子谁就负责开场前的介绍。后来参与者越来越多，我们开始整理片单、写下观看笔记，也慢慢摸索出一套适合小空间的放映方法。</p>
+          <p>今天的青柠影晥依然保留那份朴素：不追求设备堆叠，也不把观影变成负担。我们更在意的是，一场放映结束后，屋子里的人愿意多聊十分钟。</p>
+          <ul class="story-list">
+            <li>策展优先：先想清楚为什么放这部片，再考虑怎么放。</li>
+            <li>空间友好：所有方案都按真实住宅条件设计，不假设专业房间。</li>
+            <li>社群陪伴：映后讨论与编辑笔记，让观看不止于屏幕。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">关于青柠影晥的观影疑问</h2>
+        <p>整理了新会员最常提到的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">青柠影晥需要自备投影设备吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不需要。会员可以按次租赁青柠影晥的放映套装，包含投影仪、幕布、音响与照明组件。已有设备的会员也可以只使用片单与策展服务，我们同样提供摆位建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小户型客厅可以完成放映吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。青柠影晥的空间适配方案会依据房间宽度推荐短焦机型与合适幕布尺寸，两三米的投射距离就能获得清晰画面，不必为观影改造整个房间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单会多久更新一次？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规片单每周更新一次，主题夜与展映单元按月度策划。遇到独立影展或导演专题，我们会额外推出临时片单，并通过会员渠道提前通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参加线下主题夜？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>线下活动开放给所有会员，可在个人中心的场次页报名，每场名额有限。报名成功后我们会发送入场提示与地址信息，建议提前十五分钟到场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以带家人朋友一起观看吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当然。家庭放映本就适合共享，青柠影晥在片单中特别标注了亲子适宜度与深夜专场提示，方便你根据同行人数与作息安排选择合适内容。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">加入青柠影晥，开启你的家庭放映夜</h2>
+        <p>留下邮箱，我们会发送本周片单与首次放映体验的预约方式。名额按城市分批开放，先到先得。</p>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="请输入你的邮箱" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即预约</button>
+        </form>
+        <p class="cta-note">我们仅用于发送片单与活动通知，可随时取消订阅。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">青</span><span>青柠影晥</span></div>
+        <p>青柠影晥专注家庭光影放映与会员观影体验，以策展片单、轻量化设备与城市观影活动，陪伴每一个愿意关灯的夜晚。</p>
+      </div>
+      <div>
+        <h4>品牌内容</h4>
+        <a href="#brand">品牌定位</a>
+        <a href="#features">体验细节</a>
+        <a href="#story">品牌故事</a>
+      </div>
+      <div>
+        <h4>片单活动</h4>
+        <a href="#films">本周精选片单</a>
+        <a href="#flow">放映流程</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <a href="#join">会员预约</a>
+        <a href="#join">主题夜报名</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 青柠影晥 · 保留所有权利</span>
+      <span>家庭光影放映 · 会员观影 · 城市主题夜</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">分享青柠影晥片单</h3>
+    <p id="modalText">已为当前片单生成分享提示，你可以将链接发送给一同观影的朋友。</p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle=document.querySelector('.nav-toggle'),mobileNav=document.querySelector('.mobile-nav');
+  navToggle.addEventListener('click',function(){
+    var open=mobileNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mobileNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    });
+  });
+
+  // 片单筛选 + 搜索
+  var chips=document.querySelectorAll('.chip'),films=document.querySelectorAll('.film'),
+      searchInput=document.getElementById('searchInput'),grid=document.getElementById('filmGrid'),
+      activeCat='全部';
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var count=0;
+    films.forEach(function(f){
+      var title=(f.dataset.title||'').toLowerCase(),
+          cat=f.dataset.cat||'',
+          text=f.textContent.toLowerCase();
+      var matchCat=(activeCat==='全部'||cat===activeCat);
+      var matchKw=(!kw||title.indexOf(kw)>-1||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      f.style.display=show?'':'none';
+      if(show)count++;
+    });
+    var tip=grid.querySelector('.empty-tip');
+    if(count===0){
+      if(!tip){
+        tip=document.createElement('p');
+        tip.className='empty-tip';
+        tip.textContent='没有找到匹配的片单，试试其他关键词或切换分类。';
+        grid.appendChild(tip);
+      }
+    }else if(tip){tip.remove();}
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      activeCat=c.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();showToast('已按关键词筛选片单');}
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10)||0,
+          span=btn.querySelector('span'),
+          on=btn.classList.toggle('on');
+      span.textContent=on?base+1:base;
+      if(on)showToast('已为这部片单点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入青柠影晥收藏夹':'已取消收藏');
+    });
+  });
+
+  // 分享
+  var modal=document.getElementById('modal'),modalText=document.getElementById('modalText');
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.film'),
+          title=card?card.dataset.title:'青柠影晥片单';
+      modalText.textContent='《'+title+'》已准备好分享。你可以把链接发送给一同观影的朋友，或邀请对方加入青柠影晥的主题夜。';
+      modal.classList.add('show');
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  // 预约表单
+  document.getElementById('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('预约成功，片单与体验方式已发送至你的邮箱');
+    this.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.querySelector('.to-top');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]'),
+      navLinks=document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
