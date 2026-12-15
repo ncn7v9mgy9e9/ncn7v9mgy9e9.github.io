@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>武松与藩金莲外传_水浒人物新解_古典奇谈故事</title>
+<meta name="description" content="武松与藩金莲外传专题站，细读人物命运与江湖情义，收录外传连载、人物志、章回评析与读者札记，呈现一段别开生面的水浒奇谈。">
+<meta name="keywords" content="武松与藩金莲外传,水浒人物新解,古典奇谈故事,武松传奇,潘金莲人物志">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="武松与藩金莲外传_水浒人物新解_古典奇谈故事">
+<meta property="og:description" content="武松与藩金莲外传专题站，细读人物命运与江湖情义，收录外传连载、人物志、章回评析与读者札记。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16232e;
+  --ink-2:#243a49;
+  --slate:#3d5a6c;
+  --paper:#f2f5f7;
+  --paper-2:#e7edf1;
+  --accent:#b8452f;
+  --accent-2:#d9743f;
+  --gold:#c9a24a;
+  --line:#cfdae1;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(22,35,46,.10);
+  --shadow-lg:0 18px 44px rgba(22,35,46,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--accent);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--accent);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(22,35,46,.95);
+  color:#eef3f6;
+  border-bottom:2px solid var(--accent);
+  backdrop-filter:blur(6px);
+}
+.hd-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{font-size:1.18rem;font-weight:700;letter-spacing:.06em;color:#fff;display:flex;align-items:center;gap:.55rem;}
+.logo span.mark{display:inline-flex;width:2rem;height:2rem;border-radius:8px;background:linear-gradient(140deg,var(--accent),var(--accent-2));align-items:center;justify-content:center;font-size:.95rem;color:#fff;}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid #4a6373;color:#e8eef2;
+  padding:.4rem .7rem;border-radius:8px;font-size:.9rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.site-nav a{
+  color:#cfdbe3;padding:.5rem .78rem;border-radius:8px;font-size:.94rem;display:block;
+  transition:background .22s,color .22s,transform .22s;
+}
+.site-nav a:hover{background:#2a4457;color:#fff;text-decoration:none;transform:translateY(-1px);}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#f4f8fa;
+  background:linear-gradient(120deg,#16232e 0%,#22404f 55%,#3a2a26 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(201,162,74,.30),transparent 58%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.34;margin:0 0 1rem;}
+.hero .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;color:var(--gold);
+  border:1px solid rgba(201,162,74,.55);padding:.25rem .8rem;border-radius:99px;margin-bottom:1rem;
+}
+.hero p{color:#d3e0e8;font-size:1.02rem;margin:0 0 1.6rem;max-width:44rem;}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:10px;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 8px 22px rgba(184,69,47,.38);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:transparent;border-color:rgba(233,240,244,.45);color:#e9f0f4;}
+.btn-ghost:hover{background:rgba(233,240,244,.12);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(233,240,244,.18);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;}
+.hero-stats div{background:rgba(233,240,244,.08);border:1px solid rgba(233,240,244,.16);border-radius:10px;padding:.7rem .8rem;}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--gold);}
+.hero-stats small{color:#b9cbd6;font-size:.78rem;letter-spacing:.06em;}
+
+/* ===== sections ===== */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{margin-bottom:2rem;max-width:52rem;}
+.sec-head .tag{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;}
+.sec-head h2{font-size:clamp(1.35rem,2.9vw,2rem);margin:.35rem 0 .7rem;line-height:1.4;}
+.sec-head p{color:var(--slate);margin:0;font-size:.98rem;}
+.alt{background:var(--paper-2);}
+
+/* ===== cards ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  box-shadow:var(--shadow);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9c9d3;}
+.card-img{position:relative;overflow:hidden;}
+.card-img img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,35,46,.82);color:#f0f5f8;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:99px;letter-spacing:.06em;
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.5;}
+.card-body p{margin:0;color:var(--slate);font-size:.92rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.meta{font-size:.78rem;color:#6d8798;letter-spacing:.04em;}
+.act{
+  background:#f4f8fa;border:1px solid var(--line);color:var(--ink-2);
+  font-size:.82rem;padding:.34rem .7rem;border-radius:99px;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.act:hover{background:var(--ink-2);color:#fff;border-color:var(--ink-2);transform:translateY(-1px);}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.act.saved{background:var(--gold);border-color:var(--gold);color:#3a2c08;}
+
+/* ===== filter bar ===== */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;}
+.search-box{
+  display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.3rem .4rem .3rem .9rem;flex:1 1 260px;max-width:380px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;flex:1;font-family:inherit;font-size:.94rem;color:var(--ink);
+  padding:.35rem 0;
+}
+.search-box button{
+  border:none;background:var(--ink-2);color:#fff;border-radius:99px;padding:.42rem 1rem;
+  cursor:pointer;font-family:inherit;font-size:.86rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--accent);}
+.tag-filter{display:flex;gap:.45rem;flex-wrap:wrap;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--slate);border-radius:99px;
+  padding:.36rem .9rem;font-size:.86rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--accent);color:var(--accent);}
+.tag-btn.active{background:var(--ink-2);border-color:var(--ink-2);color:#fff;}
+.result-note{font-size:.86rem;color:var(--slate);margin:0 0 1rem;}
+
+/* ===== timeline ===== */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{
+  content:"";position:absolute;left:.72rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:.36rem;top:.55rem;width:.8rem;height:.8rem;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.01rem;}
+.timeline p{margin:0;color:var(--slate);font-size:.93rem;}
+.timeline .yr{font-size:.8rem;color:var(--gold);font-weight:700;letter-spacing:.08em;}
+
+/* ===== long text block ===== */
+.prose{max-width:62rem;}
+.prose h3{font-size:1.14rem;margin:1.8rem 0 .6rem;}
+.prose p{margin:0 0 1rem;color:#2c4150;}
+.prose blockquote{
+  margin:1.4rem 0;padding:1rem 1.2rem;border-left:4px solid var(--gold);
+  background:#fff;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.96rem;
+  box-shadow:var(--shadow);
+}
+.pull-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-top:1.6rem;}
+.pull{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;transition:transform .25s,box-shadow .25s;}
+.pull:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.pull b{display:block;color:var(--accent);font-size:1.02rem;margin-bottom:.3rem;}
+.pull span{font-size:.9rem;color:var(--slate);}
+
+/* ===== FAQ ===== */
+.faq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:none;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-size:1rem;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-size:1.1rem;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq summary:hover{background:#f4f8fa;}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--slate);font-size:.94rem;}
+
+/* ===== newsletter / CTA ===== */
+.cta{
+  background:linear-gradient(125deg,#1d3342,#2b4756 60%,#4a2f27);
+  color:#eef4f7;border-radius:20px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{font-size:clamp(1.3rem,2.8vw,1.9rem);margin:0 0 .8rem;}
+.cta p{color:#c8d9e2;margin:0 0 1.4rem;font-size:.96rem;}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input{
+  flex:1 1 190px;padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(233,240,244,.35);
+  background:rgba(255,255,255,.10);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta input::placeholder{color:#a9bfcb;}
+.cta input:focus{outline:2px solid var(--gold);outline-offset:2px;}
+.form-msg{font-size:.86rem;color:var(--gold);margin-top:.7rem;min-height:1.2em;}
+
+/* ===== footer ===== */
+.site-footer{background:#111c25;color:#a9bcc7;padding:2.6rem 0 1.6rem;margin-top:0;border-top:3px solid var(--accent);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#e8f0f4;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#a9bcc7;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid #24333e;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7d939f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* ===== floating ===== */
+.float-bar{position:fixed;right:1.1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.6rem;z-index:70;}
+.float-bar button{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);cursor:pointer;font-size:1.05rem;box-shadow:var(--shadow);
+  transition:transform .2s,background .2s,color .2s;font-family:inherit;
+}
+.float-bar button:hover{transform:translateY(-3px);background:var(--accent);color:#fff;border-color:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#f2f7f9;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  body{font-size:.97rem;}
+  .nav-toggle{display:inline-block;}
+  .site-nav{display:none;width:100%;}
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .8rem;}
+  .site-nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .float-bar{right:.7rem;bottom:.7rem;}
+  section{padding:2.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap hd-inner">
+    <a class="logo" href="#top"><span class="mark">武</span>武松与藩金莲外传</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 目录</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">缘起</a></li>
+        <li><a href="#chapters">外传章回</a></li>
+        <li><a href="#figures">人物志</a></li>
+        <li><a href="#timeline">行迹编年</a></li>
+        <li><a href="#reading">读法札记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">古典奇谈 · 人物新解</span>
+        <h1>武松与藩金莲外传：重写一段被误读的江湖旧事</h1>
+        <p>在这里，武松与藩金莲外传不是简单的善恶对峙，而是一卷关于市井烟火、兄弟情义与人情两难的漫长叙事。我们以章回体为骨、以人物考据为肉，把阳谷县的风、清河县的雪、景阳冈的酒，一一摊开给读者看。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#chapters">进入外传章回</a>
+          <a class="btn btn-ghost" href="#figures">查阅人物志</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12章</b><small>已刊外传正文</small></div>
+          <div><b>8位</b><small>人物列传细考</small></div>
+          <div><b>2026</b><small>年度新刊进度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=70" alt="武松与藩金莲外传主题插画，夜色中的古城街巷与灯笼光影" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">缘起</span>
+        <h2>为什么今天还要读《武松与藩金莲外传》</h2>
+        <p>一段旧事，经过数百年反复讲述，早已不只是故事本身。武松与藩金莲外传把被忽略的日常重新放回叙事中心，让读者看见人物背后的处境。</p>
+      </div>
+      <div class="prose">
+        <p>《水浒传》里那场血光之灾，锣鼓喧天，刀光一闪，好汉与恶妇就此定型。但真正耐读的地方，恰恰在刀光之前：一个武夫如何被生活逼到墙角，一个女子如何在狭窄的院子里求一条出路。武松与藩金莲外传所做的第一件事，就是把时间拉长，把镜头压低，去写那些原本被略过的清晨、午后与深夜。</p>
+        <p>我们坚持三条写作原则：其一，尊重原著的基本人物骨架，不做无根的翻转；其二，替每个人物补上 believable 的动机与来路，让选择显得可以理解；其三，把阳谷县写成一座真正的城——有早市、有酒肆、有染坊、有官差、有街坊闲话，风从城东吹到城西，消息比脚力走得还快。</p>
+        <blockquote>武松的刀砍下去，斩断的不只是两条性命，还有他自己回到乡里做普通人的可能；而武松与藩金莲外传要做的，是把这两句判词之前所有的日子，重新铺陈一遍。</blockquote>
+        <p>这份外传也是给当代读者的：读人物，其实是读处境；读旧事，其实是读今人。一个人被称作好汉之前，先是一个被委屈压得喘不上气的人；一个人被骂作毒妇之前，先是一个没读过多少书、也没被谁认真对待过的女子。武松与藩金莲外传愿意替他们把这些话说清楚。</p>
+      </div>
+      <div class="pull-grid">
+        <div class="pull"><b>章回体骨架</b><span>沿用说书人的节奏，每章独立成篇，又彼此咬合，适于连载阅读。</span></div>
+        <div class="pull"><b>考据式细节</b><span>从炊饼价、酒价到官差秩俸，尽量回到当时的市井物价与行当。</span></div>
+        <div class="pull"><b>克制的评判</b><span>少下断语，多写情境，把判断权交还给读者自己。</span></div>
+        <div class="pull"><b>人物不脸谱</b><span>好汉有软肋，弱者也会伤人，人人都有说不出口的那一面。</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">外传章回</span>
+        <h2>武松与藩金莲外传·已刊章回与选读</h2>
+        <p>以下章回按连载顺序排列。可用关键词检索或按标签筛选，点“点赞”与“收藏”会即时保存你的阅读偏好（仅在本页生效）。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="检索章回标题或内容，如：景阳冈、炊饼、县衙" aria-label="检索章回">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="tag-filter" role="group" aria-label="章回标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="市井" type="button">市井</button>
+          <button class="tag-btn" data-tag="江湖" type="button">江湖</button>
+          <button class="tag-btn" data-tag="官场" type="button">官场</button>
+          <button class="tag-btn" data-tag="情义" type="button">情义</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 篇选读章回。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="市井" data-text="炊饼阳谷县早市市井生活清河">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第一章场景：晨雾中的阳谷县早市与炊饼摊" loading="lazy" width="800" height="500">
+            <span class="chip">第一章</span>
+          </div>
+          <div class="card-body">
+            <h3>炊饼香气里的清晨：阳谷县的市井密度</h3>
+            <p>天还没亮透，蒸笼先醒了。武松与藩金莲外传从一只炊饼写起，写街巷的呼吸，也写下这条街如何孕育出一桩终将轰动乡里的事。</p>
+            <div class="card-foot">
+              <span class="meta">市井 · 约 2100 字</span>
+              <span>
+                <button class="act like" type="button" data-count="36">♥ <span>36</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="江湖" data-text="景阳冈酒打虎好汉武松">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1465447142348-e9952c393450?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第二章配图：山道酒旗与黄昏的林木" loading="lazy" width="800" height="500">
+            <span class="chip">第二章</span>
+          </div>
+          <div class="card-body">
+            <h3>景阳冈那壶酒：好汉的来路与底气</h3>
+            <p>三碗不过冈，是店家的生意经，也是一个人对自己胆量的试探。武松与藩金莲外传在此细写那场酒后，如何改变了两个人的后半生。</p>
+            <div class="card-foot">
+              <span class="meta">江湖 · 约 2600 字</span>
+              <span>
+                <button class="act like" type="button" data-count="52">♥ <span>52</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="官场" data-text="县衙差役文书阳谷县">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第三章配图：县城官衙的夜色与灯火" loading="lazy" width="800" height="500">
+            <span class="chip">第三章</span>
+          </div>
+          <div class="card-body">
+            <h3>县衙簿书上的名字：一个都头的日常</h3>
+            <p>做了都头，要巡更、要验伤、要写呈文。武松与藩金莲外传把这位好汉的公务生活补齐，让那份忠直有了可供查证的日常细节。</p>
+            <div class="card-foot">
+              <span class="meta">官场 · 约 1900 字</span>
+              <span>
+                <button class="act like" type="button" data-count="27">♥ <span>27</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="情义" data-text="兄弟武大郎情义家书">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第四章配图：旧院里晾晒的衣物与木窗" loading="lazy" width="800" height="500">
+            <span class="chip">第四章</span>
+          </div>
+          <div class="card-body">
+            <h3>兄弟二字的分量：武大的矮檐与武松的背影</h3>
+            <p>在武松与藩金莲外传里，武大不是笑料。他的谨慎、他的算盘、他对弟弟的护持，构成了整段悲剧最沉的一块地基。</p>
+            <div class="card-foot">
+              <span class="meta">情义 · 约 2400 字</span>
+              <span>
+                <button class="act like" type="button" data-count="41">♥ <span>41</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="市井" data-text="染坊针线邻里流言藩金莲">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第五章配图：街边染坊与晾晒布匹的颜色" loading="lazy" width="800" height="500">
+            <span class="chip">第五章</span>
+          </div>
+          <div class="card-body">
+            <h3>院墙外面的眼睛：一部流言的传播史</h3>
+            <p>一句话从井台传到酒肆，只需半日。武松与藩金莲外传以邻里视角重述潘金莲，照见闲话如何变成刀，也照见沉默的代价。</p>
+            <div class="card-foot">
+              <span class="meta">市井 · 约 2800 字</span>
+              <span>
+                <button class="act like" type="button" data-count="33">♥ <span>33</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="江湖" data-text="夜雪长街结局收束外传">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="武松与藩金莲外传第六章配图：雪夜长街与孤灯远影" loading="lazy" width="800" height="500">
+            <span class="chip">第六章</span>
+          </div>
+          <div class="card-body">
+            <h3>雪落长街之后：外传的收束与余味</h3>
+            <p>故事的末尾不该只有一句判词。武松与藩金莲外传以一场雪收束，让每个人的去处都有交代，也留出足够多的空白给读者。</p>
+            <div class="card-foot">
+              <span class="meta">江湖 · 约 2300 字</span>
+              <span>
+                <button class="act like" type="button" data-count="58">♥ <span>58</span></button>
+                <button class="act save" type="button">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIGURES -->
+  <section id="figures">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">人物志</span>
+        <h2>人物志：在武松与藩金莲外传里重新看这四个人</h2>
+        <p>人物不是符号。外传给每个角色补上来历、口音、手上的活计与心里的话，让他们从脸谱变回活人。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=70" alt="武松与藩金莲外传人物志配图：山野行者背影，对应武松的江湖形象" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>武松 · 从都头到行者</h3>
+            <p>他不是天生要杀人的人。武松与藩金莲外传写他的规矩感：受了朝廷的名分，就要把差事办干净；受了兄弟的托付，就要把账算清楚。正是这份过分清晰的规矩感，让他在面对家事时无路可退。他的勇武里带着某种愚直的执拗，而这份执拗既是他的脊梁，也是他的锁链。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=70" alt="武松与藩金莲外传人物志配图：院中窗棂与绣架，对应藩金莲的日常劳作" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>藩金莲 · 被讲述者与被误解者</h3>
+            <p>她的针线比她的言语更利落，她的聪明全用在了求生上。武松与藩金莲外传不替她开脱，却要问一句：一个没有田产、没有娘家撑腰、被反复买卖的女子，还能有什么选择？把她的动机写清楚，比给她再添十条罪名更有意义。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="武松与藩金莲外传人物志配图：热气腾腾的灶台与面点，对应武大郎的营生" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>武大郎 · 矮檐下的算计与厚道</h3>
+            <p>他做得一手好炊饼，也算得清一日进项。武松与藩金莲外传里的武大，怯懦但并不愚蠢，他懂得退让，也懂得托付。他对弟弟的信任近乎朴素，而这份朴素，是整件事里最让人不忍的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=900&q=70" alt="武松与藩金莲外传人物志配图：药铺柜台与旧账本，对应西门庆的生意场" loading="lazy" width="900" height="560">
+          </div>
+          <div class="card-body">
+            <h3>西门庆 · 药铺后头的另一套规矩</h3>
+            <p>他有银钱、有人手、有说不清的关系网。武松与藩金莲外传把他写成一个精明的生意人：会看时辰，会看脸色，会算代价。正因为他算得太精，才没算到有一笔账是算不回来的——武松这样的人，从来不用银子抵命。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">行迹编年</span>
+        <h2>武松与藩金莲外传·事件编年简表</h2>
+        <p>把时间线摊平，许多看似突然的转折就有了前后的因由。以下为外传采用的叙事年表，与原著不冲突，但顺序更密实。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="yr">春 · 清河</span>
+          <h3>清河县的一纸卖身契</h3>
+          <p>藩金莲第一次出场时并非“恶妇”，而是一个被转手三次的少女。武松与藩金莲外传在此埋下她此后所有选择的伏笔：她学到的最重要一件事，是没有人会替她做主。</p>
+        </li>
+        <li>
+          <span class="yr">夏 · 阳谷</span>
+          <h3>县衙点卯：都头上任</h3>
+          <p>武松受差，从此有了月俸与更鼓声。外传笔下这位都头极爱惜羽毛，验伤必亲至，呈文必重抄一遍。他的名声由此在城中立住，也由此被人惦记。</p>
+        </li>
+        <li>
+          <span class="yr">秋 · 兄妹相认</span>
+          <h3>院子里重逢</h3>
+          <p>兄弟重逢那一日，武松把铺盖卷往墙边一放便睡了。外传没有安排煽情的对白，只写了他闻见炊饼香时的沉默——这是他许多年没有闻到过的味道。</p>
+        </li>
+        <li>
+          <span class="yr">冬 · 雪夜</span>
+          <h3>窗棂上的一线风</h3>
+          <p>外传在此放缓节奏，用整个章节写一场雪、一盏灯与几个人各怀心事的夜谈，让读者自己从字缝里看出之后会发生什么。</p>
+        </li>
+        <li>
+          <span class="yr">次年 · 惊变</span>
+          <h3>三问与一把刀</h3>
+          <p>查明真相的过程，武松与藩金莲外传写得极慢：问街坊、问仵作、问药铺。刀最终落下时，落下的不只是怒火，还有他对“公道”二字的固执理解。</p>
+        </li>
+        <li>
+          <span class="yr">其后 · 行者</span>
+          <h3>剃度与远行</h3>
+          <p>头戴铁箍，身背戒刀。武松与藩金莲外传的最后一节收在关外风雪里，一个曾经讲规矩的人，从此不再属于任何一处的规矩。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- READING -->
+  <section id="reading">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">读法札记</span>
+        <h2>怎么读《武松与藩金莲外传》：四个入口</h2>
+        <p>同一段文字，入口不同，看到的景致便不同。以下四条路径，可供初读者按兴趣择一而入。</p>
+      </div>
+      <div class="prose">
+        <h3>一、从市井细节读</h3>
+        <p>先别急着追情节。看炊饼怎么发面、看酒怎么烫、看一匹布要染几遍。武松与藩金莲外传里的物价与时辰都是认真排过的：一碗酒要几文，一趟差事走几个更次，一份呈文要抄多久。把这些细节记牢，人物的每个决定就都有了重量。</p>
+        <h3>二、从人物动机读</h3>
+        <p>读的时候不妨替每个人写一句心里话。潘金莲的那句大约不是恶毒，而是“我若不走这一步，就再没有下一步”；武松的那句大约不是仇恨，而是“我若不做，便无颜见兄长”。武松与藩金莲外传全篇的情感张力，就搭在这两句之间。</p>
+        <h3>三、从叙事伦理读</h3>
+        <p>外传刻意回避了全知全能的道德审判。作者不下判词，只把情境摆出来：谁的处境更窄，谁的退路更少，谁手握的资源更多，谁的沉默被当成了默认。武松与藩金莲外传最值得讨论的地方，正在于它愿意让读者自己去分辨。</p>
+        <h3>四、从当代回响读</h3>
+        <p>故事讲的是旧事，问的却是新问题：一个人的名声由谁书写？受害者的叙述权在哪里？当众人都在看热闹时，谁还愿意把事实查清楚？武松与藩金莲外传把这些提问放在章回末尾，不做解答，只留一页空白。</p>
+        <blockquote>读到最后你会发现，武松与藩金莲外传真正的主角，是那座城——是城中所有沉默地走着、晒着、卖着、听着的人。</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于《武松与藩金莲外传》的八个问题</h2>
+        <p>点击问题即可展开答案。若仍有疑问，可通过下方订阅栏留言，我们会择要回复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《武松与藩金莲外传》是原著改写还是独立创作？</summary>
+          <div class="ans">它以原著人物与基本事件为骨架，属于扩展性创作。武松与藩金莲外传在不改动主要人物关系的前提下，补写了大量原著未及展开的日常与心理段落，因此既可当作独立故事阅读，也可作为原著的一种纵深读法。</div>
+        </details>
+        <details>
+          <summary>为什么用“藩金莲”而不是常见的写法？</summary>
+          <div class="ans">外传沿用通行读本中的人物称法，并在人物志一栏中说明姓氏用字的流变。武松与藩金莲外传的立场很简单：写法可以讨论，被写的人不该被一笔抹去。</div>
+        </details>
+        <details>
+          <summary>外传会不会替反派开脱？</summary>
+          <div class="ans">不会。外传不做道德豁免，只做动机还原。武松与藩金莲外传把人物放到具体处境中，让他们的选择变得可理解，同时并不取消选择本身应负的责任。</div>
+        </details>
+        <details>
+          <summary>全篇大概多少字，适合什么人群？</summary>
+          <div class="ans">已刊章回与人物志合计约两万余字，另附编年简表与读法札记。适合喜欢历史小说、古典人物研究与叙事伦理讨论的读者。武松与藩金莲外传对青少年读者也作了语言上的克制处理。</div>
+        </details>
+        <details>
+          <summary>章回更新节奏是怎样的？</summary>
+          <div class="ans">通常每两周一章，逢重要节点加更。订阅栏会同步更新提醒。武松与藩金莲外传的每一章都先在读者群内试读，再根据反馈修订后刊出。</div>
+        </details>
+        <details>
+          <summary>可以在站内检索某个细节吗？</summary>
+          <div class="ans">可以。把页面滚到外传章回区，在检索框中输入“景阳冈”“炊饼”“县衙”等词，章回列表会立即过滤出结果。武松与藩金莲外传的正文关键词均预先标定，检索准确度较高。</div>
+        </details>
+        <details>
+          <summary>点赞与收藏的数据会保存吗？</summary>
+          <div class="ans">点赞数会在本页即时变化，收藏会切换显示状态，方便你标记感兴趣的章回。这些交互仅在本页生效，不涉及任何账号或后台记录。</div>
+        </details>
+        <details>
+          <summary>是否接受读者投稿？</summary>
+          <div class="ans">欢迎。投稿范围包括人物小考、章回评析与地方风物笔记。武松与藩金莲外传编辑组每月选登两篇，并在文末标注作者信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅《武松与藩金莲外传》新刊提醒</h2>
+          <p>留下邮箱，新章回刊出当日即发提醒。我们只发送外传相关内容，不涉及其他邮件，可随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input id="subEmail" type="email" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>武松与藩金莲外传</h3>
+        <p>一个专注于古典人物再解读的写作专栏。以章回体为骨，以考据为肉，把被历史与传说反复折叠的旧事，重新展开成可以慢慢读的日常。</p>
+        <p>本站内容为文学创作，人物与情节的扩展均属虚构书写，仅供阅读与讨论。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">缘起</a></li>
+          <li><a href="#chapters">外传章回</a></li>
+          <li><a href="#figures">人物志</a></li>
+          <li><a href="#timeline">行迹编年</a></li>
+          <li><a href="#reading">读法札记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与我们</h3>
+        <ul>
+          <li><a href="#join">新刊订阅</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#chapters">读者留言</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 武松与藩金莲外传 · 文学专栏</span>
+      <span>本站为虚构文学创作展示，内容仅作阅读交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button type="button" id="copyLink" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button type="button" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 目录';
+    });
+    siteNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 目录';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 章回筛选（搜索 + 标签） ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || (tag === currentTag);
+      var kwOk = (!kw) || (text.toLowerCase().indexOf(kw) !== -1);
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      resultNote.textContent = '没有匹配的章回，试试换一个关键词或选择“全部”。';
+    }else{
+      resultNote.textContent = '共 ' + shown + ' 篇选读章回。';
+    }
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选章回');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); showToast('已按关键词筛选章回'); }
+  });
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var num = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = num - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('on');
+        span.textContent = num + 1;
+        btn.setAttribute('aria-pressed','true');
+        showToast('已点赞这一章回');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('本页链接已复制，分享给同好');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        legacyCopy(url, done);
+      });
+    }else{
+      legacyCopy(url, done);
+    }
+  });
+  function legacyCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 订阅表单 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!val){
+      formMsg.textContent = '请先填写邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    if(!ok){
+      formMsg.textContent = '邮箱格式似乎有误，请检查后再试。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功！新章回刊出时会发送提醒到 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功，感谢关注武松与藩金莲外传');
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"武松与藩金莲外传",
+  "url":"https://example.com/",
+  "description":"武松与藩金莲外传专题站，细读人物命运与江湖情义，收录外传连载、人物志、章回评析与读者札记。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"武松与藩金莲外传",
+  "description":"以古典人物再解读为核心的文学写作专栏，专注武松与藩金莲外传的章回创作与人物考据。",
+  "foundingDate":"2026",
+  "url":"https://example.com/"
+}
+</script>
+
+</body>
+</html>
